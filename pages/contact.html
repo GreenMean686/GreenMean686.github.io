@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact</title>
+    <link rel="stylesheet" href="../assets/css/normalize.css" />
+    <link rel="stylesheet" href="../assets/css/styles.css" />
+
+    <style>
+      body {
+        background-repeat: no-repeat;
+      }
+
+      nav section {
+        display: flex;
+        margin-left: 38%;
+      }
+
+      #form {
+        margin-left: 38%;
+      }
+
+      h2 {
+        margin-left: 36%;
+      }
+
+      main a:hover {
+        color: red;
+      }
+
+      main a {
+        text-decoration: none;
+      }
+
+      nav a:visited,
+      nav a {
+        color: #f3ddbf;
+      }
+    </style>
+  </head>
+  <body>
+    <nav>
+      <section>
+        <article>
+          <h3><a href="../index.html">Home</a></h3>
+        </article>
+        <article>
+          <h3><a href="contact.html">|Contact</a></h3>
+        </article>
+        <article>
+          <h3><a href="about.html">|About|</a></h3>
+        </article>
+        <article>
+          <div id="dropdown">
+            <h3>Potatoes</h3>
+            <div id="dropdown-content">
+              <h3><a href="types.html">TYPES</a></h3>
+              <h3><a href="growing.html">GROWING</a></h3>
+              <h3><a href="dishes.html">FOODS</a></h3>
+              <h3><a href="colors.html">COLORS</a></h3>
+            </div>
+          </div>
+        </article>
+      </section>
+    </nav>
+
+    <main>
+      <h2>Message me!</h2>
+
+      <!-- modify this form HTML and place wherever you want your form -->
+      <form action="https://formspree.io/f/mvkrbdwv" method="POST" id="form">
+        <label>
+          Your email:
+          <input type="email" name="email" />
+        </label>
+        <br />
+        <label>
+          Your message:
+          <textarea name="message"></textarea>
+        </label>
+        <!-- your other form fields go here -->
+        <button type="submit">Send</button>
+      </form>
+    </main>
+
+    <footer>Website by Travis Taylor.</footer>
+  </body>
+</html>

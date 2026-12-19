@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Potatoes</title>
+    <link rel="stylesheet" href="assets/css/normalize.css" />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+
+    <style>
+      #mashedPotato {
+        position: relative;
+        top: 20px;
+        width: 70%; /*230px;*/
+      }
+
+      main {
+        margin-left: 32.9%; /*500px;*/
+        background-color: #4d432d;
+        width: 32.9%; /*500px;*/
+        padding-left: 0.7%; /*10px;*/
+        padding-top: 0.7%; /*10px;*/
+        margin-top: 0.7%; /*10px;*/
+        font-family: "Quicksand", serif;
+      }
+
+      #secondParagraph {
+        display: flex;
+      }
+
+      #topPage {
+        padding: 0px 0px 250px 0px;
+        margin: 0 3.3% 0 3.3%; /*0 50px 0 50px;*/
+        background: url(assets/images/potatoes/pixnio-1920x1440.jpg) no-repeat;
+      }
+
+      nav {
+        left: 38.2%;
+      }
+
+      nav section {
+        display: flex;
+      }
+
+      #whyPotatoes {
+        margin-right: 0.7%; /*10px;*/
+        width: 200px; /*200px*/
+      }
+
+      @media screen and (max-width: 844px) {
+        #mashedPotato {
+          width: 120px;
+        }
+
+        main {
+          width: 270px;
+          padding: 10px;
+        }
+
+        nav {
+          left: 26.2%;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <section>
+          <article>
+            <h3><a href="index.html">Home</a></h3>
+          </article>
+          <article>
+            <h3><a href="pages/contact.html">|Contact</a></h3>
+          </article>
+          <article>
+            <h3><a href="pages/about.html">|About|</a></h3>
+          </article>
+          <article>
+            <div id="dropdown">
+              <h3>Potatoes</h3>
+              <div id="dropdown-content">
+                <h3><a href="pages/types.html">TYPES</a></h3>
+                <h3><a href="pages/growing.html">GROWING</a></h3>
+                <h3><a href="pages/dishes.html">FOODS</a></h3>
+                <h3><a href="pages/colors.html">COLORS</a></h3>
+              </div>
+            </div>
+          </article>
+        </section>
+      </nav>
+
+      <h1>Potatoes</h1>
+      <div id="topPage"></div>
+    </header>
+
+    <main>
+      <div>
+        <h2>Thanks for coming to my website!</h2>
+        <p>
+          For my final I decided to learn about potatoes and put what I learned
+          into different web pages.
+        </p>
+      </div>
+
+      <section id="secondParagraph">
+        <article id="whyPotatoes">
+          <h2>Why potatoes?</h2>
+          <p>
+            I chose potatoes because they have a lot of tasty food you can make
+            with them, and I want to learn about how potatoes grow.
+          </p>
+        </article>
+        <article>
+          <img
+            src="assets/images/dishes/330px-Mashed_Potatoes_(8211829871).jpg"
+            id="mashedPotato"
+            alt="mashed potatoes"
+          />
+        </article>
+      </section>
+    </main>
+    <footer>Website by Travis Taylor.</footer>
+  </body>
+</html>

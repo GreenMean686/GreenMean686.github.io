@@ -1,0 +1,97 @@
+@font-face {
+  font-family: Lexend Exa;
+  src: url(../fonts/Lexend_Exa,Quicksand/Lexend_Exa/LexendExa-VariableFont_wght.ttf);
+}
+
+@font-face {
+  font-family: Quicksand;
+  src: url(../fonts/Lexend_Exa,Quicksand/Quicksand/Quicksand-VariableFont_wght.ttf);
+}
+
+body {
+  display: block;
+  background: linear-gradient(180deg, #2a2418 0%, #4d432d 78.37%);
+  color: #f3ddbf;
+  box-sizing: border-box;
+}
+
+footer {
+  background-color: #2a2418;
+  padding: 1.97% 0 1.97% 0; /*30px 0 30px 0;*/
+  margin-top: 3.3%; /*50px*/
+  text-align: center;
+  font-size: 100%; /*20px;*/
+  /*width:1003.2*/
+}
+
+nav,
+h1,
+h2,
+#dropdown-content h3 {
+  font-family: "Lexend Exa", sans-serif;
+}
+
+h1 {
+  /*100px;*/
+  font-size: 100px;
+  letter-spacing: 5px; /*5px;*/
+  position: relative;
+  margin-left: 30.9%; /*470px;*/
+  margin-bottom: 0px;
+  width: 32.9%; /*500px;*/
+  margin-top: 0px;
+  width: 39.45%; /*600px;*/
+}
+
+nav {
+  position: relative;
+  display: flex;
+}
+
+nav h3 {
+  font-size: 18.72px;
+}
+
+#dropdown {
+  position: relative;
+  text-decoration: underline;
+}
+
+#dropdown-content {
+  display: none;
+  position: absolute;
+}
+
+#dropdown:hover #dropdown-content {
+  display: block;
+  left: 2px;
+  top: 15px;
+  background-color: #4d432d;
+  padding-left: 5px;
+  padding-right: 5px;
+  z-index: 1;
+  border: #2a2418 2px solid;
+}
+
+nav a:hover {
+  color: red;
+}
+
+a:visited {
+  color: #f3ddbf;
+}
+
+@media screen and (max-width: 844px) {
+  h1 {
+    width: 290px;
+    font-size: 50px;
+    margin-left: 33.1%; /*280px;*/
+    font-size: 50px;
+  }
+
+  nav {
+    font-size: 10px;
+    width: 20px;
+    left: 44.5%; /*350px;*/
+  }
+}

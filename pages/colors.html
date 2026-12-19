@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Potato Colors</title>
+    <link rel="stylesheet" href="../assets/css/normalize.css" />
+    <link rel="stylesheet" href="../assets/css/styles.css" />
+
+    <style>
+      #brown {
+        position: relative;
+        left: 30.2%; /*200px;*/
+      }
+
+      main section {
+        width: 29.6%; /*450px;*/
+        position: relative;
+        left: 24%;
+      }
+
+      img {
+        width: 26.3%; /*400px;*/
+      }
+
+      section {
+        display: flex;
+        clear: both;
+      }
+
+      main {
+        margin: 3.3% 19.1% 0 23.7%; /*50px 290px 0 360px;*/
+      }
+
+      h1 {
+        width: 52.6%; /*800px;*/
+        font-size: 50px;
+        margin-left: 33.9%;
+      }
+
+      h3 {
+        position: relative;
+        left: 9.9%; /*150px;*/
+        font-size: 50px;
+        font-family: "Lexend Exa", sans-serif;
+      }
+
+      nav {
+        left: 36%;
+        width: 36.9%; /*500px;*/
+      }
+
+      nav a:hover {
+        color: red;
+      }
+
+      nav a {
+        text-decoration: none;
+      }
+
+      #yellowText {
+        left: 6.6%; /*100px;*/
+      }
+
+      .redAndYellow {
+        width: 100%;
+      }
+
+      #red {
+        width: 111%;
+      }
+
+      main article {
+        margin-right: 20px;
+      }
+
+      @media screen and (max-width: 592px) {
+        nav {
+          left: 20%;
+        }
+
+        main section {
+          left: 0;
+        }
+
+        #brown {
+          width: 200px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <section>
+          <article>
+            <h3><a href="../index.html">Home</a></h3>
+          </article>
+          <article>
+            <h3><a href="contact.html">|Contact</a></h3>
+          </article>
+          <article>
+            <h3><a href="about.html">|About|</a></h3>
+          </article>
+          <article>
+            <div id="dropdown">
+              <h3>Potatoes</h3>
+              <div id="dropdown-content">
+                <h3><a href="types.html">TYPES</a></h3>
+                <h3><a href="growing.html">GROWING</a></h3>
+                <h3><a href="dishes.html">FOODS</a></h3>
+                <h3><a href="colors.html">COLORS</a></h3>
+              </div>
+            </div>
+          </article>
+        </section>
+      </nav>
+    </header>
+
+    <h1>Potato Colors</h1>
+
+    <main>
+      <img
+        src="../assets/images/potato_colors/330px-Russet_Potato_(20692852716).jpg"
+        alt="brown potato"
+        id="brown"
+      />
+      <h2>
+        A lot of potatoes are brown. But they can also be other colors like...
+      </h2>
+
+      <section>
+        <article>
+          <img
+            src="../assets/images/potato_colors/250px-Solanum_tuberosum_Red_Scarlett20170523_7825.jpg"
+            alt="red potato"
+            class="redAndYellow"
+            id="red"
+          />
+          <h3>Red</h3>
+        </article>
+
+        <article>
+          <img
+            src="../assets/images/potato_colors/pixnio-4651x3047.jpg"
+            alt="yellow potato"
+            class="redAndYellow"
+          />
+          <h3 id="yellowText">Yellow</h3>
+        </article>
+      </section>
+    </main>
+
+    <footer>Website by Travis Taylor.</footer>
+  </body>
+</html>

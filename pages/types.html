@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Potato Types</title>
+    <link rel="stylesheet" href="../assets/css/normalize.css" />
+    <link rel="stylesheet" href="../assets/css/styles.css" />
+
+    <style>
+      h1,
+      nav,
+      h2 {
+        font-family: "Lexend Exa", sans-serif;
+      }
+
+      nav {
+        left: 26.2%;
+      }
+
+      h1 {
+        width: 65.8%; /*1000px;*/
+        font-size: 80px;
+        margin-left: 19.7%; /*300px;*/
+        margin-bottom: 1.3%; /*20px;*/
+      }
+
+      p {
+        font-family: "Quicksand", serif;
+      }
+
+      section p {
+        margin-left: 0.7%; /*10px;*/
+      }
+
+      #potato {
+        width: 52.6%; /*800px;*/
+        margin-left: 1.3%; /*20px;*/
+      }
+
+      #potato img {
+        width: 100%;
+      }
+
+      #text {
+        width: 26.3%; /*400px;*/
+        background: #4d432d;
+        padding-left: 1.3%; /*20px;*/
+      }
+      nav section {
+        display: flex;
+        margin-left: 9.2%; /*140px;*/
+      }
+
+      main section {
+        display: flex;
+        margin-left: 190px;
+      }
+
+      @media screen and (max-width: 727px) {
+        main section {
+          flex-direction: column;
+          margin-left: 26.1%;
+        }
+
+        #text {
+          width: 300px;
+        }
+
+        #potato {
+          width: 300px;
+        }
+
+        header h1 {
+          width: 300px;
+          font-size: 50px;
+          margin-left: 26.1%;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <header>
+      <nav>
+        <section>
+          <article>
+            <h3><a href="../index.html">Home</a></h3>
+          </article>
+          <article>
+            <h3><a href="contact.html">|Contact</a></h3>
+          </article>
+          <article>
+            <h3><a href="about.html">|About|</a></h3>
+          </article>
+          <article>
+            <div id="dropdown">
+              <h3>Potatoes</h3>
+              <div id="dropdown-content">
+                <h3><a href="types.html">TYPES</a></h3>
+                <h3><a href="growing.html">GROWING</a></h3>
+                <h3><a href="dishes.html">FOODS</a></h3>
+                <h3><a href="colors.html">COLORS</a></h3>
+              </div>
+            </div>
+          </article>
+        </section>
+      </nav>
+
+      <h1>Types of Potatoes</h1>
+    </header>
+
+    <main>
+      <section>
+        <aside id="text">
+          <h2>Russet</h2>
+          <p>
+            Russet potatoes have a starchy taste. People use them to make French
+            fries or baked potatoes.
+          </p>
+
+          <h2>Satina</h2>
+          <p>
+            Satina potatoes are soft and taste buttery. You can store them for a
+            long time, and they don’t get scabs easily. They can be used in
+            mashed potatoes.
+          </p>
+
+          <h2>Red Gold</h2>
+          <p>
+            These potatoes grow very early. They have a reddish pink color and
+            are good for selling, but they can’t be stored for too long.
+          </p>
+
+          <h2>Kennebec</h2>
+          <p>
+            Kennebec potatoes can last in lots of different climates. They also
+            have high yields, so they’re good for growing a lot of potatoes. A
+            lot of people use these for frying.
+          </p>
+        </aside>
+
+        <aside id="potato">
+          <img
+            src="../assets/images/potatoes/pixnio-5790x3860.jpg"
+            alt="potatoes"
+          />
+        </aside>
+      </section>
+    </main>
+
+    <footer>Website by Travis Taylor.</footer>
+  </body>
+</html>

@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Potato Dishes</title>
+    <link rel="stylesheet" href="../assets/css/normalize.css" />
+    <link rel="stylesheet" href="../assets/css/styles.css" />
+
+    <style>
+      footer {
+        clear: both;
+      }
+
+      main section {
+        display: flex;
+        width: 90%;
+        margin-left: 70px;
+      }
+
+      img {
+        width: 100%;
+      }
+
+      main article {
+        margin-left: 8%; /*170px;*/
+      }
+
+      h1 {
+        font-size: 50px;
+        width: 55.9%; /*850px;*/
+        position: relative;
+        right: 9.9%; /*150px;*/
+        margin-bottom: 3.3%; /*50px;*/
+      }
+
+      nav {
+        left: 36.2%;
+        width: 32.9%; /*500px;*/
+      }
+
+      nav section {
+        display: flex;
+      }
+
+      a:hover {
+        color: red;
+      }
+
+      main a {
+        text-decoration: none;
+      }
+
+      #mashedPotatoImg {
+        height: 45%;
+        width: 85%;
+      }
+
+      #bakedPotatoText {
+        position: relative;
+        left: 15%; /*40px;*/
+      }
+
+      #mashedPotatoText {
+        position: relative;
+        left: 8%; /*30px;*/
+      }
+
+      #fryText {
+        position: relative;
+        left: 25%; /*100px;*/
+      }
+
+      #frenchFries {
+        margin-left: 6%; /*100px;*/
+      }
+
+      #bakedPotatoImg {
+        background-color: #f3ddbf;
+        width: 90%;
+      }
+
+      @media screen and (max-width: 652px) {
+        main section {
+          flex-direction: column;
+        }
+
+        nav {
+          left: 5%;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <section>
+          <article>
+            <h3><a href="../index.html">Home</a></h3>
+          </article>
+          <article>
+            <h3><a href="contact.html">|Contact</a></h3>
+          </article>
+          <article>
+            <h3><a href="about.html">|About|</a></h3>
+          </article>
+          <article>
+            <div id="dropdown">
+              <h3>Potatoes</h3>
+              <div id="dropdown-content">
+                <h3><a href="types.html">TYPES</a></h3>
+                <h3><a href="growing.html">GROWING</a></h3>
+                <h3><a href="dishes.html">FOODS</a></h3>
+                <h3><a href="colors.html">COLORS</a></h3>
+              </div>
+            </div>
+          </article>
+        </section>
+      </nav>
+    </header>
+
+    <main>
+      <h1>Food Made of Potatoes</h1>
+
+      <section>
+        <article>
+          <div id="bakedPotatoImg">
+            <img
+              src="../assets/images/dishes/330px-Baked_potato_(Clovis,_CA_June_2022).png"
+              alt="baked potato"
+            />
+          </div>
+          <h2 id="bakedPotatoText">Baked Potato</h2>
+        </article>
+
+        <article>
+          <img
+            src="../assets/images/dishes/330px-Mashed_Potatoes_(8211829871).jpg"
+            alt="mashed potatoes"
+            id="mashedPotatoImg"
+          />
+          <h2 id="mashedPotatoText">Mashed Potato</h2>
+        </article>
+
+        <article id="frenchFries">
+          <img
+            src="../assets/images/dishes/330px-Truffle_oil_french_fries_(33024792848).jpg"
+            alt="french fries"
+            id="frenchFryImg"
+          />
+          <h2 id="fryText">French Fries</h2>
+        </article>
+      </section>
+    </main>
+
+    <footer>Website by Travis Taylor.</footer>
+  </body>
+</html>
